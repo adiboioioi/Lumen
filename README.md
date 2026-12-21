@@ -46,9 +46,22 @@ An almost 250-page report was also produced alongside the project (not included 
 | Testing | JUnit 5, Maven Surefire |
 | Collaboration | Git, GitLab, Jira, Agile/Scrum practices |
 
-## Team and my contributions
+## Chi Yin Ning’s portfolio
 
-**Developed:** Tharun Selva, Paul Bayliss, Callum FitzGerald, Chi Ning and Abdulrahman Ahmado.
+Lumen was built by **Tharun Selva, Paul Bayliss, Callum FitzGerald, Chi Yin Ning and Abdulrahman Ahmado**.
+
+### My contributions
+
+- **JavaFX and usability** — I worked on device settings in FXML, adjusted control placement and replaced checkboxes with toggle buttons. The team’s broader accessibility work includes high contrast and scalable text.
+- **Forecasting and insights** — I implemented solar forecasting and forecast insights, corrected the load and time period used in calculations, connected insight messages to the database and added JUnit coverage.
+- **Energy charts and devices** — I separated household and grid source mix charts and added numbered pages showing five devices at a time in the weekly breakdown.
+- **Price indicators** — I added the price surge light and connected the indicator to the simulation’s current interval cost.
+
+### Attribution and history
+
+This portfolio is based on [Tharun Selva’s public Lumen repository](https://github.com/TharunSelva/Lumen/tree/676e9ad5522e5406db4eaae28da4145ea128cd16). In that export, 46 of my commits used the placeholder `Adrian <adrian@placeholder.invalid>`. This copy restores my GitHub identity on those author and matching committer records. That changes commit IDs, including those of descendants. Historical files, messages, dates, merge structure and other contributors’ identities are preserved. This README update is a separate portfolio commit.
+
+### Team acknowledgements
 
 **Tharun** and **Paul** were the **group leaders and software developers**, contributing across project management, backend architecture and frontend implementation. 
 - **Project leadership:** Organising sprints, allocating and tracking work in Jira, refining user stories and acceptance criteria, prioritising the backlog, coordinating meetings and managing feedback from our supervisor and pilot / user feedback sessions.

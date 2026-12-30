@@ -3,17 +3,16 @@
 
 # ⚡ Lumen
 
-### Understand your energy. Reduce costs. Make greener choices.
+**Smart home energy management with real-time insights, forecasts, and actionable recommendations.**
 
-**A smart home energy management application that transforms household energy data into real-time insights, forecasts and actionable recommendations.**
+![Status Completed](https://img.shields.io/badge/Status-Completed-0A6B5C?style=for-the-badge)
+![Java 17](https://img.shields.io/badge/Java-17-141A16?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaFX 21](https://img.shields.io/badge/JavaFX-21-0A6B5C?style=for-the-badge)
+![SQLite](https://img.shields.io/badge/SQLite-Maven-24292F?style=for-the-badge&logo=sqlite&logoColor=white)
 
-![Project Status](https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge)
-![Java](https://img.shields.io/badge/Java-17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaFX](https://img.shields.io/badge/JavaFX-21-4285F4?style=for-the-badge)
-![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Maven](https://img.shields.io/badge/Build-Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+**[Features](#features)** · [Tech stack](#tech-stack)
 
-*University of Southampton · COMP2300 Software Design & Development Project*
+*University of Southampton · COMP2300 Software Design & Development Project. Understand your energy. Reduce costs. Make greener choices.*
 
 </div>
 
